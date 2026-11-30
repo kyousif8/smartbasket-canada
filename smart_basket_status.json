@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-11-23T21:29:37.808833+00:00",
+  "generated_at": "2026-11-30T23:10:32.373170+00:00",
   "region": "Greater Toronto Area (prices depend on the store each site assigns)",
   "stores": {
     "no_frills": {
-      "count": 1006,
-      "newest": "2026-11-16T19:48:30.974441+00:00",
-      "carried_over": true
+      "count": 1014,
+      "newest": "2026-11-30T22:49:24.333048+00:00",
+      "carried_over": false
     },
     "real_canadian_superstore": {
-      "count": 1007,
-      "newest": "2026-11-16T19:58:44.325149+00:00",
-      "carried_over": true
+      "count": 1029,
+      "newest": "2026-11-30T22:59:57.494613+00:00",
+      "carried_over": false
     },
     "loblaws": {
-      "count": 1010,
-      "newest": "2026-11-16T20:09:05.278245+00:00",
-      "carried_over": true
+      "count": 1023,
+      "newest": "2026-11-30T23:10:09.135966+00:00",
+      "carried_over": false
     }
   },
   "scrapers": {
     "loblaw": {
       "scraper": "loblaw",
-      "finished_at": "2026-11-23T21:29:19.884892+00:00",
-      "products": 0,
-      "per_store": {},
-      "blocked": true,
-      "errors": [
-        "no_frills: bot-check page; stopped",
-        "real_canadian_superstore: bot-check page; stopped",
-        "loblaws: bot-check page; stopped"
-      ],
+      "finished_at": "2026-11-30T23:10:14.960249+00:00",
+      "products": 3456,
+      "per_store": {
+        "no_frills": 1152,
+        "real_canadian_superstore": 1152,
+        "loblaws": 1152
+      },
+      "blocked": false,
+      "errors": [],
       "note": ""
     },
     "metro": {
       "scraper": "metro",
-      "finished_at": "2026-11-23T21:29:37.528524+00:00",
+      "finished_at": "2026-11-30T23:10:32.115825+00:00",
       "products": 0,
       "per_store": {},
       "blocked": false,
@@ -43,7 +43,7 @@
     },
     "walmart": {
       "scraper": "walmart",
-      "finished_at": "2026-11-23T21:29:36.497251+00:00",
+      "finished_at": "2026-11-30T23:10:31.294468+00:00",
       "products": 0,
       "per_store": {},
       "blocked": true,
@@ -54,7 +54,7 @@
     },
     "sobeys": {
       "scraper": "sobeys",
-      "finished_at": "2026-11-23T21:29:37.699240+00:00",
+      "finished_at": "2026-11-30T23:10:32.267352+00:00",
       "products": 0,
       "per_store": {},
       "blocked": false,
@@ -63,7 +63,6 @@
     }
   },
   "blocked_scrapers": [
-    "loblaw",
     "walmart"
   ]
 }
